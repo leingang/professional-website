@@ -19,9 +19,6 @@ resources:
 - flow-demo.js
 ---
 
-<!-- Imported from Math.SE by tools/import_stackexchange.py. Trim or paraphrase
-     the quoted question, expand the answer, then delete `draft: true`. -->
-
 ::: {.callout-note .se-question appearance="simple"}
 ## The question
 
