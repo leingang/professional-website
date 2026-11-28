@@ -1,0 +1,45 @@
+---
+title: "Visualizing nonconservative vector fields"
+date: 2026-11-28
+description: "Vector fields can induce rotation even when all the vectors point in one direction"
+categories: [math, vector-calculus]
+resources:
+  - flow-demo.js
+---
+
+Earlier this month, Math Stack Exchange user
+[Kolkatas](https://math.stackexchange.com/users/1781165/kolkatas) asked why the
+vector field $\mathbf{F}(x,y)=\left< y,0 \right>$ is not conservative. Its plot
+shows nothing but horizontal arrows pointing to the right, so “there is no
+circle,” and yet $\frac{\partial P}{\partial y} \neq \frac{\partial Q}{\partial x}$.
+[My answer](/blog/answers/2026-11-17-math-why-vector-field-fx-y-y-0-is-not-conservative/)
+([original on Math.SE](https://math.stackexchange.com/questions/5154532/why-vector-field-fx-y-y-0-is-not-conservative/5154540#5154540))
+gave the short version. Here is the longer one, with a demo you can play with.
+
+Kolkatas is correct that the irrotationality condition $\frac{\partial P}{\partial y} = \frac{\partial Q}{\partial x}$ is necessary for the vector field to be conservative. And for this vector field, $\frac{\partial P}{\partial y} = 1$ while $\frac{\partial Q}{\partial x} = 0$. So it is not conservative.
+
+But Kolkatas is incorrect that one should be able to see circles in nonconservative field.  Here is a plot of the vector field. All the vectors are horizontal, so no “circles” are visible.
+
+```{=html}
+<div id="flow-demo" class="my-3"></div>
+<script src="flow-demo.js"></script>
+```
+
+But if you drop a wheel in the plane and let it move according to the flow, you see the wheel both moves and rotates. In the upper half-plane,
+the “top” of the wheel has a longer vector emanating from it, which means that point moves faster. At the “bottom” of the wheel, the vector is pushing in the same direction but not as strong. The result is that the wheel is pushed to the right, but also rotates clockwise slightly.
+
+This type of nonconservative motion is called *shearing*. In a [shear transformation](https://en.wikipedia.org/wiki/Shear_mapping), points are displaced in a single direction by an amount proportional to their distance from a fixed line in that direction. It's not hard to see that in a coordinate system where that “fixed line” is the $x$-axis, the vector field associated with such a transformation would have components similar to $\left< y, 0 \right>$. A square placed in the vector field would be stretched in the horizontal direction, as one side moves faster than the other.
+
+But you can still find the circles. Notice
+$$ \left< y, 0 \right>
+= \left< \frac{y}{2},\frac{x}{2}\right> + \left< \frac{y}{2},-\frac{x}{2}\right>
+= \nabla\left(\frac{xy}{2}\right)+ \left< \frac{y}{2},-\frac{x}{2}\right>
+$$
+The first term is a gradient vector field, and the second is purely rotational. You can isolate each of these and see that the first exhibits no rotation (but lots of stretching), while the second induces circular motion around the origin.
+
+If we add a third component equal to zero, we can see the complete [Helmholtz decomposition](https://en.wikipedia.org/wiki/Helmholtz_decomposition) of $\mathbf{F}$:
+$$ \left< y, 0, 0 \right>
+= \nabla\left(\frac{xy}{2}\right)
++ \nabla \times \left< 0,0,\frac{1}{4}(x^2+y^2) \right>
+$$
+The irrotational component is the gradient of a function, and the rotational component is the curl of a vector field.

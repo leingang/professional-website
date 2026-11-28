@@ -1,7 +1,7 @@
 ---
-title: Visualizing nonconservative vector fields
+title: Why is the vector field $\left< y,0 \right>$ not conservative?
 date: '2026-11-17'
-description: Vector fields can induce rotation even when all the vectors point in one direction
+description: “There is no circle” is too reductive a restatement of the condition that there must be no rotation in a conservative vector field.
 categories:
 - math.se
 license: CC BY-SA 4.0
@@ -15,59 +15,36 @@ se-tags:
 - multivariable-calculus
 - vector-analysis
 - vector-fields
-resources:
-- flow-demo.js
 ---
 
 ::: {.callout-note .se-question appearance="simple"}
 ## The question
 
-Math Stack Exchange user [Kolkatas](https://math.stackexchange.com/users/1781165/kolkatas) [asks](https://math.stackexchange.com/questions/5154532/why-vector-field-fx-y-y-0-is-not-conservative):
+Math Stack Exchange user [Kolkatas](https://math.stackexchange.com/users/1781165/kolkatas) [asks](https://math.stackexchange.com/questions/5154532/why-vector-field-fx-y-y-0-is-not-conservative) (2026-11-17; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)):
 
-> I want to check if the vector field $\mathbf{F}(x,y)=\left< y,0 \right>$ is conservative. 
+> I want to check if the vector field $\mathbf{F}(x,y)=\left< y,0 \right>$ is conservative.
 >
-> On Desmos, the picture of this vector field in the upper half-plane shows horizontal arrows pointing to the right. 
+> On Desmos, the picture of this vector field in the upper half-plane shows horizontal arrows pointing to the right.
 >
-> Since there is no circle, I thought that it was conservative. 
+> Since there is no circle, I thought that it was conservative.
 >
-> But with $P(x,y)=y$ and $Q(x,y)=0$, we see that 
+> But with $P(x,y)=y$ and $Q(x,y)=0$, we see that
 > $\frac{\partial P}{\partial y} \neq \frac{\partial Q}{\partial x}$
-> at any point in the domain. 
+> at any point in the domain.
 >
-> **What is my mistake in understanding?** 
-
-(2026-11-17; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)):
-
+> **What is my mistake in understanding?**
 :::
 
-Kolkatas is correct that the irrotationality condition $\frac{\partial P}{\partial y} = \frac{\partial Q}{\partial x}$ is necessary for the vector field to be conservative. And for this vector field, $\frac{\partial P}{\partial y} = 1$ while $\frac{\partial Q}{\partial x} = 0$. So it is not conservative.
-
-But Kolkatas is incorrect that one should be able to see circles in nonconservative field.  Here is a plot of the vector field. All the vectors are horizontal, so no “circles” are visible.
-
-```{=html}
-<div id="flow-demo" class="my-3"></div>
-<script src="flow-demo.js"></script>
-```
-
-But if you drop a wheel in the plane and let it move according to the flow, you see the wheel both moves and rotates. In the upper half-plane,
-the “top” of the wheel has a longer vector emanating from it, which means that point moves faster. At the “bottom” of the wheel, the vector is pushing in the same direction but not as strong. The result is that the wheel is pushed to the right, but also rotates clockwise slightly.
-
-This type of nonconservative motion is called *shearing*. In a [shear transformation](https://en.wikipedia.org/wiki/Shear_mapping), points are displaced in a single direction by an amount proportional to their distance from a fixed line in that direction. It's not hard to see that in a coordinate system where that “fixed line” is the $x$-axis, the vector field associated with such a transformation would have components similar to $\left< y, 0 \right>$. A square placed in the vector field would be stretched in the horizontal direction, as one side moves faster than the other.
+“There is no circle” is too reductive a restatement of the condition that there must be no *rotation* in a conservative vector field. The more precise statement comes from the curl, as you computed.
 
 But you can still find the circles. Notice
-$$ \left< y, 0 \right>
-= \left< \frac{y}{2},\frac{x}{2}\right> + \left< \frac{y}{2},-\frac{x}{2}\right> 
+$$\mathbf{F}(x,y)
+= \left< \frac{y}{2},\frac{x}{2}\right> + \left< \frac{y}{2},-\frac{x}{2}\right>
 = \nabla\left(\frac{xy}{2}\right)+ \left< \frac{y}{2},-\frac{x}{2}\right>
 $$
-The first term is a gradient vector field, and the second is purely rotational. You can isolate each of these and see that the first exhibits no rotation (but lots of stretching), while the second induces circular motion around the origin.
+So $\mathbf{F}$ differs from a circular vector field by a conservative vector field.
 
-If we add a third component equal to zero, we can see the complete [Helmholtz decomposition](https://en.wikipedia.org/wiki/Helmholtz_decomposition) of $\mathbf{F}$:
-$$ \left< y, 0, 0 \right>
-= \nabla\left(\frac{xy}{2}\right)
-+ \nabla \times \left< 0,0,\frac{1}{4}(x^2+y^2) \right>
-$$
-The irrotational component is the gradient of a function, and the rotational component is the curl of a vector field.
-
+I expanded on this answer, with an interactive demo, in [Visualizing nonconservative vector fields](/blog/posts/2026-11-28-visualizing-nonconservative-vector-fields/).
 
 ::: {.se-attribution}
 Originally posted as [an answer](https://math.stackexchange.com/questions/5154532/why-vector-field-fx-y-y-0-is-not-conservative/5154540#5154540) on Mathematics Stack Exchange, 2026-11-17. Licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
