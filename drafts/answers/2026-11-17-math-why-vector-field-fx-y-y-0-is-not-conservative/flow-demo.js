@@ -74,8 +74,12 @@ if (typeof document !== "undefined") (() => {
       <button type="button" class="btn btn-sm btn-outline-primary" data-act="reset">Reset</button>
       <button type="button" class="btn btn-sm btn-outline-primary" data-act="square">Re-square fluid</button>
       <div class="form-check mb-0 ms-1">
-        <input class="form-check-input" type="checkbox" id="flow-demo-parcel" checked>
-        <label class="form-check-label small" for="flow-demo-parcel">Show fluid square</label>
+        <input class="form-check-input" type="checkbox" id="flow-demo-wheel">
+        <label class="form-check-label small" for="flow-demo-wheel">Wheel</label>
+      </div>
+      <div class="form-check mb-0">
+        <input class="form-check-input" type="checkbox" id="flow-demo-parcel">
+        <label class="form-check-label small" for="flow-demo-parcel">Fluid square</label>
       </div>
     </div>
     <canvas style="display:block;width:100%;border:1px solid var(--bs-border-color);border-radius:.375rem;cursor:crosshair;touch-action:manipulation"
@@ -86,6 +90,7 @@ if (typeof document !== "undefined") (() => {
   const canvas  = root.querySelector("canvas");
   const readout = root.querySelector(".text-muted");
   const parcelOn = root.querySelector("#flow-demo-parcel");
+  const wheelOn  = root.querySelector("#flow-demo-wheel");
   const btn = (a) => root.querySelector(`[data-act="${a}"]`);
   const ctx = canvas.getContext("2d");
 
@@ -205,26 +210,34 @@ if (typeof document !== "undefined") (() => {
       ctx.globalAlpha = 1;
     }
 
-    // wheel: rim, four spokes, one highlighted
-    const X = sx(wheel.x), Y = sy(wheel.y), r = R * scale;
-    ctx.beginPath(); ctx.arc(X, Y, r, 0, 2 * Math.PI);
-    ctx.globalAlpha = 0.85; ctx.fillStyle = c.bg; ctx.fill(); ctx.globalAlpha = 1;
-    ctx.strokeStyle = c.accent; ctx.lineWidth = 2.5; ctx.stroke();
-    for (let i = 0; i < 4; i++) {
-      const a = wheel.theta + (i * Math.PI) / 2;  // math angle; screen y is flipped
-      ctx.beginPath();
-      ctx.moveTo(X, Y); ctx.lineTo(X + r * Math.cos(a), Y - r * Math.sin(a));
-      ctx.lineWidth = i ? 1.5 : 3.5; ctx.strokeStyle = i ? c.accent : c.ink;
-      ctx.stroke();
+    // wheel: rim, four spokes, one highlighted (still simulated while hidden)
+    if (wheelOn.checked) {
+      const X = sx(wheel.x), Y = sy(wheel.y), r = R * scale;
+      ctx.beginPath(); ctx.arc(X, Y, r, 0, 2 * Math.PI);
+      ctx.globalAlpha = 0.85; ctx.fillStyle = c.bg; ctx.fill(); ctx.globalAlpha = 1;
+      ctx.strokeStyle = c.accent; ctx.lineWidth = 2.5; ctx.stroke();
+      for (let i = 0; i < 4; i++) {
+        const a = wheel.theta + (i * Math.PI) / 2;  // math angle; screen y is flipped
+        ctx.beginPath();
+        ctx.moveTo(X, Y); ctx.lineTo(X + r * Math.cos(a), Y - r * Math.sin(a));
+        ctx.lineWidth = i ? 1.5 : 3.5; ctx.strokeStyle = i ? c.accent : c.ink;
+        ctx.stroke();
+      }
+      ctx.beginPath(); ctx.arc(X, Y, 2.5, 0, 2 * Math.PI); ctx.fillStyle = c.ink; ctx.fill();
     }
-    ctx.beginPath(); ctx.arc(X, Y, 2.5, 0, 2 * Math.PI); ctx.fillStyle = c.ink; ctx.fill();
 
     // readout: both numbers are measured, not looked up
     const w = wheelSpin(f, wheel.x, wheel.y, R), cu = curl(f, wheel.x, wheel.y);
     const dir = Math.abs(w) < 1e-6 ? "no spin" : w < 0 ? "clockwise" : "counterclockwise";
     const num = (t) => (Math.abs(t) < 5e-3 ? 0 : t).toFixed(2).replace("-", "−");
+    if (!wheelOn.checked && !parcelOn.checked) {
+      readout.textContent = "Turn on the wheel or the fluid square, then click anywhere to drop it.";
+      return;
+    }
     readout.textContent =
-      `Wheel at (${num(wheel.x)}, ${num(wheel.y)}) · spin ω = ${num(w)} rad/s, ${dir} · curl = ${num(cu)}` +
+      (wheelOn.checked
+        ? `Wheel at (${num(wheel.x)}, ${num(wheel.y)}) · spin ω = ${num(w)} rad/s, ${dir} · curl = ${num(cu)}`
+        : `Curl at (${num(wheel.x)}, ${num(wheel.y)}) = ${num(cu)}`) +
       (running ? "" : " · paused");
   }
 
@@ -249,6 +262,10 @@ if (typeof document !== "undefined") (() => {
   btn("reset").addEventListener("click", () => dropAt(START.x, START.y));
   btn("square").addEventListener("click", () => (parcel = makeParcel(wheel.x, wheel.y)));
   select.addEventListener("change", () => dropAt(drop.x, drop.y));
+  // Both start hidden. When the first one is switched on, restart from the drop point
+  // so the reader sees the motion from the beginning rather than mid-flight.
+  for (const [box, other] of [[wheelOn, parcelOn], [parcelOn, wheelOn]])
+    box.addEventListener("change", () => { if (box.checked && !other.checked) dropAt(drop.x, drop.y); });
   btn("pause").textContent = running ? "Pause" : "Play";
 
   new ResizeObserver(resize).observe(root);
