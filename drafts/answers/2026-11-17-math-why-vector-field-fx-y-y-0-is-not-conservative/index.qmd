@@ -1,7 +1,7 @@
 ---
-title: Why vector field $f(x,y)=(y,0)$ is not conservative?
+title: Visualizing nonconservative vector fields
 date: '2026-11-17'
-description: “There is no circle” is too reductive a restatement of the condition that there must be no rotation in a conservative vector field. The more precise statement…
+description: Vector fields can induce rotation even when all the vectors point in one direction
 categories:
 - math.se
 license: CC BY-SA 4.0
@@ -16,6 +16,8 @@ se-tags:
 - multivariable-calculus
 - vector-analysis
 - vector-fields
+resources:
+- flow-demo.js
 ---
 
 <!-- Imported from Math.SE by tools/import_stackexchange.py. Trim or paraphrase
@@ -24,26 +26,40 @@ se-tags:
 ::: {.callout-note .se-question appearance="simple"}
 ## The question
 
-[Why vector field $f(x,y)=(y,0)$ is not conservative?](https://math.stackexchange.com/questions/5154532/why-vector-field-fx-y-y-0-is-not-conservative), asked by [Kolkatas](https://math.stackexchange.com/users/1781165/kolkatas) on Mathematics Stack Exchange (2026-11-17; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)):
+Math Stack Exchange user [Kolkatas](https://math.stackexchange.com/users/1781165/kolkatas) [asks](https://math.stackexchange.com/questions/5154532/why-vector-field-fx-y-y-0-is-not-conservative):
 
-> I want to check if the vector field $f(x,y)=(y,0)$ is conservative in upper half plane, i.e. $\{(x,y): y>0\}$. 
+> I want to check if the vector field $\mathbf{F}(x,y)=\left< y,0 \right>$ is conservative in the upper half plane, i.e. $\{(x,y): y>0\}$. 
 >
 > On desmos.com, the picture of this vector field in the upper half-plane shows horizontal arrows pointing to the right. 
 >
 > Since there is no circle, I thought that it was conservative. 
 >
 > But with $P(x,y)=y$ and $Q(x,y)=0$, we see that 
-> $$P_y\neq Q_x$$
+> $P_y\neq Q_x$
 > at any point in the domain. 
 >
-> **What is my mistake in understanding?** I am totally confused here myself, due to improper reading on online resources; I trust here the suggestions of experts on this site!
+> **What is my mistake in understanding?** 
+
+(2026-11-17; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)):
+
 :::
+
 
 “There is no circle” is too reductive a restatement of the condition that there must be no *rotation* in a conservative vector field. The more precise statement comes from the curl, as you computed. 
 
 But you can still find the circles. Notice
-$$f(x,y) = (y/2,x/2) + (y/2,-x/2) = \nabla\left(\frac{xy}{2}\right)+ (y/2,-x/2)$$
+$$\mathbf{F}(x,y) 
+= \left< \frac{y}{2},\frac{x}{2}\right> + \left< \frac{y}{2},-\frac{x}{2}\right> 
+= \nabla\left(\frac{xy}{2}\right)+ \left< \frac{y}{2},-\frac{x}{2}\right>
+$$
 So $f$ differs from a circular vector field by a conservative vector field.
+
+You can watch this happen below. Click anywhere to drop a small wheel into the flow. Its spin is measured from how the field pushes on its rim, and nothing about it is built in. In $\left< y,0\right>$ the wheel turns clockwise, exactly as fast as it does in the rotational part $\left< \frac{y}{2},-\frac{x}{2}\right>$. In the conservative part it doesn't turn at all, although the fluid square around it is still stretched.
+
+```{=html}
+<div id="flow-demo" class="my-3"></div>
+<script src="flow-demo.js"></script>
+```
 
 ::: {.se-attribution}
 Originally posted as [an answer](https://math.stackexchange.com/questions/5154532/why-vector-field-fx-y-y-0-is-not-conservative/5154540#5154540) on Mathematics Stack Exchange, 2026-11-17. Licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
