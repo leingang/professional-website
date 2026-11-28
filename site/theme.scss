@@ -11,15 +11,17 @@ $ink:        #212529;
 $slate:      #2c3e5c;   // primary accent
 $link:       #1f66b3;   // close to Courant's link blue, slightly deeper
 
-$body-color: $ink;
+// `!default` so theme-dark.scss can override these: Quarto puts the dark
+// layer's defaults first, and a plain assignment here would undo them.
+$body-color: $ink !default;
 $primary:    $slate;
-$link-color: $link;
-$link-hover-color: darken($link, 12%);
-$navbar-bg:  #ffffff;
-$navbar-fg:  #4c4c4c;
-$navbar-hl:  $slate;
-$footer-bg:  #f8f8f8;
-$border-color: #e6e6e6;
+$link-color: $link !default;
+$link-hover-color: darken($link-color, 12%) !default;
+$navbar-bg:  #ffffff !default;
+$navbar-fg:  #4c4c4c !default;
+$navbar-hl:  $slate !default;
+$footer-bg:  #f8f8f8 !default;
+$border-color: #e6e6e6 !default;
 
 /*-- scss:rules --*/
 .navbar {
