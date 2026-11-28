@@ -14,7 +14,7 @@ shows nothing but horizontal arrows pointing to the right, so “there is no
 circle,” and yet $\frac{\partial P}{\partial y} \neq \frac{\partial Q}{\partial x}$.
 [My answer](/blog/answers/2026-11-17-math-why-vector-field-fx-y-y-0-is-not-conservative/)
 ([original on Math.SE](https://math.stackexchange.com/questions/5154532/why-vector-field-fx-y-y-0-is-not-conservative/5154540#5154540))
-gave the short version. Here is the longer one, with a demo you can play with.
+gave the short version. Here is the longer one, with a demo applet.
 
 Kolkatas is correct that the irrotationality condition $\frac{\partial P}{\partial y} = \frac{\partial Q}{\partial x}$ is necessary for the vector field to be conservative. And for this vector field, $\frac{\partial P}{\partial y} = 1$ while $\frac{\partial Q}{\partial x} = 0$. So it is not conservative.
 
