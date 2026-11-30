@@ -147,6 +147,11 @@ made the connection precise in “On the cohomology of impossible figures”
 (*Leonardo* 25, 1992): the impossibility of a figure like this is measured by a
 cohomology class, and $\mathbf{F}$ is the standard example of a nonzero one, a
 field that is *closed* (curl zero) but not *exact* (not a gradient).
+Turned around, fields like this are a way to detect holes: if a domain carries
+a field with zero curl that isn't conservative, the domain can't be simply
+connected. I made that point in
+[another old answer](/blog/answers/2017-05-11-math-why-cant-all-vector-functions-not-be-gradient-of-a-scalar-fu/),
+which also uses $\mathbf{F}$ as its counterexample.
 
 ## The pysicist's way out
 
