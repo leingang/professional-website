@@ -1,0 +1,125 @@
+---
+title: "Hold on to the memories"
+date: 2026-08-07
+description: "My closing remarks for GSTEM 2026: Barbenheimer, brat summer, a bleak year, and a rebound."
+categories: [gstem, mentoring]
+image: gstem-brat.png
+image-alt: "The word “gstem” in lowercase dark gray letters on a lime-green background."
+---
+
+Every summer, GSTEM brings high-school students to NYU for six weeks of
+research with mentors in science, technology, engineering and math. The
+program's mission, in a phrase I coined a few years ago, is *raising
+representation through mentorship and community*. I've been with it since the
+beginning, and I give a speech at the start and the end of each summer. This
+is the closing speech, lightly edited for those who
+weren't in the room.
+
+## Thirty-nine days
+
+Thirty-nine days ago, on the first day of GSTEM, I made a few predictions:
+
+- You will learn things here that you couldn't learn anywhere else.
+- You will achieve things you didn't think possible.
+- You will form close friendships here, some of which will be lifelong.
+
+I'm back again to put the other bookend on this program.
+I think I got all three right.
+
+## GSTEM by the year
+
+Over the years I've come up with a few other ways to picture this program that I've fathered into teenagerdom.
+
+In 2023, GSTEM turned 10. That summer was overwhelmed by two blockbuster
+movies, *Barbie* and *Oppenheimer*.
+[Memes like this one](https://knowyourmeme.com/memes/barbenheimer) were everywhere,
+contrasting two clashing (or maybe just complementary) personalities: fun and
+flirty versus hard-bitten genius. I thought it described well what our
+students go through in the program. They can thrive and grow in every facet
+of their personalities.
+
+![](barbenheimer.jpg){fig-alt="A two-panel meme. On the left, Barbie, smiling in a pink convertible, is labeled “GSTEM student.” On the right, a black-and-white close-up of Oppenheimer in a fedora with a cigarette is also labeled “GSTEM student.”"}
+
+In 2024 we were overwhelmed with fizzy pop bangers, among them Charli XCX's
+album *Brat*, and it was [brat summer](https://knowyourmeme.com/memes/brat-summer). At the time she said “brat is a girl who is messy but also
+honest, sometimes has a breakdown but parties through it.” I thought that
+described the STEM experience well: messy, honest, unpredictable, and improved
+by collaboration.
+
+![](gstem-brat.png){fig-alt="The word “gstem” in lowercase dark gray letters on a lime-green background, in the style of the cover of Charli XCX's album Brat."}
+
+Last year, well, last year was kind of bleak. The government felt emboldened
+to suppress what it saw as wrongthink. Some of our mentors couldn't
+participate because their funding had been revoked, or because they feared
+taking part would cost them their funding.
+
+This is why pipeline programs like GSTEM are so important: when young people
+turn away from STEM careers, they very rarely turn back. Every day the
+government antagonizes science, we lose a few more future scientists. Some of
+them will work in other countries, and some will just never materialize.
+Either way, as a society, we lose the breakthroughs and the economic power that
+STEM careers generate. Punishing science for ideological reasons is the
+epitome of cutting off your nose to spite your face.
+
+## A rebound year
+
+This year feels more like a rebound. New York had an incredible summer:
+
+- The World Cup
+- America's 250th birthday
+- A royal wedding (Taylor Swift and Travis Kelce) in the World's Most Famous Arena
+- Smoke from Canadian wildfires that turned the sky orange.
+- A cyclosporiasis outbreak that made us all suddenly afraid to eat lettuce. (That one is among the more immediate consequences of an anti-science
+  government.)
+
+And once more, an incredible GSTEM program. For the first time, one of the
+panelists in our panel discussion was an alum of the program. That was a full
+circle moment for us. We look forward to the day when a GSTEM alum is a GSTEM
+mentor.
+
+To this year's students: even though we predicted it, we are once again
+astonished by what you accomplished. And I suspect your parents are too.
+
+So where do we stand, one year later from one year later? Right where we
+belong. I think it's best expressed in a short rhyme, which evokes another
+unique New York phenomenon of the Summer of 2026:
+
+> | Our students are **shining**
+> | Our parents are **beaming**
+> | GSTEM is alive
+> | **[Knicks in five!](https://knowyourmeme.com/memes/my-mayor-muslim-my-bagels-jewish-my-christian-dior-knicks-in-four)**
+
+## Thanks
+
+It takes a village to raise a child. These are some of our villagers:
+
+- The Alfred P. Sloan Foundation, without whose support this program never
+  would have gotten off the ground.
+- The Winston Foundation, whose support lets us include the ever more
+  important field of data science.
+- SquarePoint, Kim and Shelley Goldenberg, and our anonymous donors.
+- Our mentors: thank you for paying it forward.
+- The NYU staff across the university who make the program possible, and our
+  course assistants, who were always ready to do the needful.
+
+And Catherine Tissot. This is the part where I try to make her cry.
+
+Catherine has worked tirelessly to put GSTEM on the map, to widen its reach
+and deepen its impact. She is truly dedicated to the GSTEM mission and to
+every one of its participants. I don't think any of our students actually work
+around the clock, but at any hour of the day, some student is working and
+Catherine is supporting them. She pulled it off again. She loves her job, and
+we love her back.
+
+## Take it home with you
+
+It's time to say goodbye, but not farewell. You have papers to write! When you
+leave, take home with you:
+
+- **Lifelong friendships.** As New York's most famous newlywed said: “Hold on
+  to the memories, they will hold on to you.”
+- **A network of professional contacts** for advice and connections going
+  forward.
+- **Plans for the future.** We would welcome your application to NYU!
+
+Tomorrow, get ready for the next step in your lives and your careers.
