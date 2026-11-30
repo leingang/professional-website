@@ -153,7 +153,7 @@ connected. I made that point in
 [another old answer](/blog/answers/2017-05-11-math-why-cant-all-vector-functions-not-be-gradient-of-a-scalar-fu/),
 which also uses $\mathbf{F}$ as its counterexample.
 
-## The pysicist's way out
+## The physicist's way out
 
 There's still a puzzle. The curl is zero everywhere $\mathbf{F}$ is defined, and
 yet the circulation around the unit circle is $2\pi$. Green's theorem says the
