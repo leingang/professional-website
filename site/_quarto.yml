@@ -45,6 +45,9 @@ website:
       - icon: github
         href: https://github.com/leingang
         aria-label: GitHub
+      - icon: bluesky
+        href: https://bsky.app/profile/matthewleingang.bsky.social
+        aria-label: Bluesky
       - icon: rss
         href: blog/index.xml
         aria-label: RSS feed

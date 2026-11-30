@@ -45,3 +45,5 @@ person:
       url: https://orcid.org/0000-0001-7021-1696
     - label: GitHub
       url: https://github.com/leingang
+    - label: Bluesky
+      url: https://bsky.app/profile/matthewleingang.bsky.social

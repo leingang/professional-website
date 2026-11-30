@@ -17,7 +17,8 @@ image: images/social-card.png
 [Email](mailto:{{< meta person.personal-email >}}) ·
 [CV](cv.qmd) ·
 [LinkedIn](https://www.linkedin.com/in/matthewleingang/) ·
-[GitHub](https://github.com/leingang)
+[GitHub](https://github.com/leingang) ·
+[Bluesky](https://bsky.app/profile/matthewleingang.bsky.social)
 :::
 :::
 

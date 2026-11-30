@@ -22,7 +22,8 @@ Courant Institute of Mathematical Sciences, New York University\
 {{< meta person.email >}} · {{< meta person.website >}}\
 [LinkedIn](https://www.linkedin.com/in/matthewleingang/) ·
 [ORCID 0000-0001-7021-1696](https://orcid.org/0000-0001-7021-1696) ·
-[GitHub](https://github.com/leingang)
+[GitHub](https://github.com/leingang) ·
+[Bluesky](https://bsky.app/profile/matthewleingang.bsky.social)
 
 ## Appointments
 
