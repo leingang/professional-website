@@ -5,7 +5,6 @@ description: Essentially, you're asking what's wrong with this (obviously wrong)
 categories:
 - math.se
 license: CC BY-SA 4.0
-draft: true
 se-site: math
 se-answer-id: 4170057
 se-link: https://math.stackexchange.com/questions/4169996/integration-of-3x2ydxx3dy-by-two-methods/4170057#4170057
@@ -17,13 +16,10 @@ se-tags:
 - solution-verification
 ---
 
-<!-- Imported from Math.SE by tools/import_stackexchange.py. Trim or paraphrase
-     the quoted question, expand the answer, then delete `draft: true`. -->
-
 ::: {.callout-note .se-question appearance="simple"}
 ## The question
 
-[Integration of $3x^2ydx+x^3dy$ by two methods](https://math.stackexchange.com/questions/4169996/integration-of-3x2ydxx3dy-by-two-methods), asked by [aarbee](https://math.stackexchange.com/users/87430/aarbee) on Mathematics Stack Exchange (2021-06-11; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)):
+Math Stack Exchange user [aarbee](https://math.stackexchange.com/users/87430/aarbee) [asks](https://math.stackexchange.com/questions/4169996/integration-of-3x2ydxx3dy-by-two-methods) (2021-06-11; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)):
 
 > >Find $\int(3x^2ydx+x^3dy)$
 >
@@ -61,13 +57,15 @@ We can't integrate this to $\left.f(x(t),y(t))\right|^b_a$ unless $y'(t) = 0$.
 On the other hand, we can substitute for $C$ an $L$-shaped path $C_1+C_2$, where $C_1$ is the horizontal line from $(x(a),y(a))$ to $(x(b),y(a))$, and $C_2$ is the vertical line from $(x(b),y(a))$ to $(x(b),y(b))$.  
 $$\begin{align*}
     \int_{C_1} \frac{\partial f}{\partial x}\,dx
-    &= \int_a^b f(x(t),y(a))x'(t)\,dt 
+    &= \int_a^b \frac{\partial f}{\partial x}(x(t),y(a))\,x'(t)\,dt 
     \\&= f(x(b),y(a)) - f(x(a),y(a))
-    \\\int_{C_2} \frac{\partial f}{\partial y}\,dx
-    &= \int_a^b f(x(b),y(t))y'(t)\,dt 
+    \\\int_{C_2} \frac{\partial f}{\partial y}\,dy
+    &= \int_a^b \frac{\partial f}{\partial y}(x(b),y(t))\,y'(t)\,dt 
     \\&= f(x(b),y(b)) - f(x(b),y(a))
 \end{align*}$$
 The two of these add up to $f(x(b),y(b)) - f(x(a),y(a)) = \int_C df$.
+
+The same split, $\int \vec F\cdot d\vec r = \int F_x\,dx + \int F_y\,dy$, is behind [another question](/blog/answers/2017-05-11-math-why-cant-all-vector-functions-not-be-gradient-of-a-scalar-fu/), where it seems to show that every vector field is a gradient.
 
 ::: {.se-attribution}
 Originally posted as [an answer](https://math.stackexchange.com/questions/4169996/integration-of-3x2ydxx3dy-by-two-methods/4170057#4170057) on Mathematics Stack Exchange, 2021-06-11, with [edits](https://math.stackexchange.com/posts/4170057/revisions) by [Integreek](https://math.stackexchange.com/users/1361661/integreek). Licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

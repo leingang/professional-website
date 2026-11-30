@@ -116,7 +116,7 @@ So the answer to “is $\mathbf{F}$ conservative?” depends on the domain:
 - On any region that doesn't wrap around the origin (a half-plane, a disk
   that misses the origin, the plane minus a ray), $\mathbf{F}$ is conservative.
   All of these are simply connected, which is the additional hypothesis the textbooks
-  attach to “zero curl implies conservative.”
+  attach to [“zero curl implies conservative.”](/blog/answers/2017-04-25-math-determining-whether-a-vector-field-is-conservative/)
 - On the punctured plane, which isn't simply connected, it isn't.
 
 ## Escher's staircase

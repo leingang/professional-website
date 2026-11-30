@@ -61,7 +61,7 @@ So if $\vec F$ has a curl of zero, and the domain of $\vec F$ is connected and s
 
 It's worth noting that the sufficient conditions are not just differential ($\nabla \times \vec F = \vec 0$), but topological (domain is connected and simply connected).  To follow this point, if we have a domain and we want to know more about its shape, we might try to construct vector fields with zero curl but which aren't conservative.  If we could find one, we would know the domain is not simply connected.  This kind of study is called *algebraic topology*.
 
-I expanded on the example $\left< -y/(x^2+y^2), x/(x^2+y^2) \right>$, with an interactive demo, in [A vortex that doesn't rotate](/blog/posts/2026-11-30-a-vortex-that-doesnt-rotate/).
+I expanded on the example $\left< -y/(x^2+y^2), x/(x^2+y^2) \right>$, with an interactive demo, in [A vortex that doesn't rotate](/blog/posts/2026-11-30-a-vortex-that-doesnt-rotate/). And the splitting step in your edit, $\int \vec F\cdot d\vec r = \int F_x\,dx + \int F_y\,dy$, goes wrong the same way as in [this later question](/blog/answers/2021-06-11-math-integration-of-3x2ydxx3dy-by-two-methods/).
 
 ::: {.se-attribution}
 Originally posted as [an answer](https://math.stackexchange.com/questions/2276588/why-cant-all-vector-functions-not-be-gradient-of-a-scalar-function/2276652#2276652) on Mathematics Stack Exchange, 2017-05-11. Licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
