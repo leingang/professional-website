@@ -1,0 +1,92 @@
+---
+title: "“Do we have to know this?”"
+date: 2026-12-07
+description: "Before an exam, students ask about scope, difficulty, and curves more than about the material. Psychology has a few names for why."
+categories: [teaching]
+draft: true
+---
+
+```{=html}
+<!-- DRAFT written with Claude. Replace the TODO comments with your own
+     examples, and put the opening in your own words. The ideas and citations have been
+     checked. The suggestions at the end are reasoned, not tested. Keep
+     them framed that way. -->
+```
+
+'Tis the season for final exams. Each year I spend time in class and create space on the course discussion board for students to ask questions while they prepare. Here are a few of the most frequent ones:
+
+“What is the format of the exam?”
+
+“Is the exam cumulative?”
+
+“Will the exam favor recent material more, or all material equally?”
+
+“Do we have to know X?” (X could be a proof, an application, a fact, the name of a fact, or one of many other details.)
+
+“Are the exam questions closer to the quiz questions in difficulty, or to the homework questions?”
+
+“How many questions are on the exam?”
+
+“Is there going to be a curve?”
+
+Most of these questions are about the exam, but to varying degrees, I question the value of the information sought. Much less frequently do I get questions like:
+
+“Can you explain X?”
+
+“I tried this problem and I got stuck. Can you help?”
+
+“The way I see this topic is ... Do you agree, or am I missing something?”
+
+This is not a post to punch down on students! I know plenty of legendary, snarky answers to these questions. I heard of a professor who threatened to keep track of all “Do we have to know X?” questions and guarantee that each X would appear on the exam. And I once had a paragraph on my syllabus that read: “The final is cumulative. The final is cumulative. The final is cumulative.” Instead, I want to turn this observation into actionable information.
+
+Questions about the exam aren't unreasonable. Students should know what's in scope and what's out of bounds. But asking about the fine distribution of topics seem misguided. Do they intend to apportion their study time in the exact same amounts? If I say the exam problems will be between quiz and homework problems in difficulty, will they only seek out problems in that interval to study? Once I answered the “How many questions?” question with: “There are 27 questions on the exam. If you don't mind me asking, what are you going to do differently now that you know this?” I got a nervous shrug.
+
+Psychology has a few terms that fit this behavior.
+
+## Answering an easier question
+
+Daniel Kahneman and Shane Frederick described *attribute substitution*: when a question is hard to answer, people often answer an easier, related question instead, without noticing that they've switched.[^1]
+
+[^1]: Daniel Kahneman and Shane Frederick, “Representativeness revisited: Attribute substitution in intuitive judgment,” in T. Gilovich, D. Griffin, and D. Kahneman (eds.), *Heuristics and Biases: The Psychology of Intuitive Judgment*, Cambridge University Press, 2002, pp. 49–81.
+
+The question a student actually has to answer before an exam is *Am I ready for this exam?* Answering it honestly means testing yourself, and that risks finding out you aren't. The easier question is *Am I working on exam-related things?* Asking about scope, format, and grading answers that one right away, and the answer is yes. The vague activity of “studying” slips from learning the material the exam will test, to learning about the exam itself.
+
+Strictly speaking, attribute substitution is about judgment: the student concludes "I'm preparing well" from the wrong evidence. What I see in office hours is a behavior that follows from that judgment. Call it *task substitution*: choosing a task that is easier and still feels productive.
+
+## Familiar isn't the same as understood
+
+The same pattern shows up in how students study once they do sit down with the material. Rereading notes or worked-out solutions to example problems makes the material feel familiar, and familiarity is easy to mistake for mastery. Robert Bjork's work on *desirable difficulties* argues that the strategies that feel slow and effortful, like recalling from memory, spacing study out, and mixing problem types, are often the ones that make learning stick.[^2]
+
+[^2]: Robert A. Bjork, “Memory and metamemory considerations in the training of human beings,” in J. Metcalfe and A. Shimamura (eds.), *Metacognition: Knowing about Knowing*, MIT Press, 1994, pp. 185–205.
+
+Two studies make this concrete. When Karpicke, Butler, and Roediger asked college students how they study, rereading was the most commonly reported strategy by a wide margin.[^3] And in an experiment by Roediger and Karpicke, students who repeatedly studied a passage felt more confident about remembering it than students who were repeatedly tested on it. A week later, the tested students remembered substantially more.[^4]
+
+[^3]: Jeffrey D. Karpicke, Andrew C. Butler, and Henry L. Roediger III, “[Metacognitive strategies in student learning: Do students practise retrieval when they study on their own?](https://pubmed.ncbi.nlm.nih.gov/19358016/)” *Memory* 17(4), 2009, pp. 471–479.
+
+[^4]: Henry L. Roediger III and Jeffrey D. Karpicke, “[Test-enhanced learning: Taking memory tests improves long-term retention](https://pubmed.ncbi.nlm.nih.gov/16507066/),” *Psychological Science* 17(3), 2006, pp. 249–255.
+
+Scope questions have a similar appeal: they end cleanly. "Is Theorem 3 on the exam?" has an answer, and once you have it, that uncertainty is settled. "Do I understand Theorem 3?" doesn't end so neatly.
+
+## The herring gull
+
+The idea I find most useful comes from ethology. In the mid-twentieth century, Niko Tinbergen and others noticed that animals caught between two strong urges sometimes do something unrelated to either. Tinbergen's best-known example is the herring gull. Two males meeting at the edge of their territories are torn between attacking and fleeing, and one of them may start pulling up grass. Tinbergen called this a *displacement activity*.[^5]
+
+[^5]: Niko Tinbergen, “‘Derived’ activities: Their causation, biological significance, origin, and emancipation during evolution,” *Quarterly Review of Biology* 27(1), 1952, pp. 1–32; and *The Herring Gull's World*, Collins, 1953.
+
+Students before an exam face their own version of that conflict. They want to do well, and they dread the experience of being stuck and not understanding. Neither urge wins, so they do something next to the task: they reorganize notes, make a study schedule, or ask whether the exam is cumulative. It eases the tension without resolving it.
+
+Sociology has a related term. Robert Merton described *goal displacement* in bureaucracies, where following the procedures becomes the goal and the purpose they were meant to serve drops out of view.[^6] Asking about the exam is a means of preparing for it. It can quietly take the place of preparing.
+
+[^6]: Robert K. Merton, “Bureaucratic structure and personality,” *Social Forces* 18(4), 1940, pp. 560–568.
+
+## What I might do about it
+
+If the gull is the right picture, telling students to focus probably won't help much, because the problem isn't a lack of willpower. The trigger is the conflict, so the better approach is to make the hard part less costly and the substitutes less available. These are suggestions that follow from the ideas above, not interventions I've tested:
+
+- **Answer the scope question with a problem.** "Do we have to know X?" "Yes. Here's a problem that will tell you whether you do."
+- **Give a concrete first step.** "Try these three problems and mark exactly where you get stuck" is easier to start than "review chapter 7."
+- **Say out loud that getting stuck is normal.** It's not evidence that you're bad at this. It's what learning feels like from the inside.
+- **Keep the logistics short.** Answer scope and format questions briefly and in writing, so they don't take over a review session.
+- **Build review sessions around retrieval.** Worked problems and self-quizzing instead of a summary lecture.
+
+<!-- TODO: anything you already do along these lines, and how it's gone. -->
