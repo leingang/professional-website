@@ -3,6 +3,8 @@ title: "“Do we have to know this?”"
 date: 2026-12-07
 description: "Before an exam, students ask about scope, difficulty, and curves more than about the material. Psychology has a few names for why."
 categories: [teaching]
+image: herring-gull.jpg
+image-alt: "A herring gull standing on a ledge by the water, its yellow beak wide open mid-call."
 ---
 
 ‘Tis the season for final exams. Each year I spend time in class and create space on the course discussion board for students to ask questions while they prepare. Here are a few of the most frequent ones:
@@ -60,6 +62,8 @@ Two studies make this concrete. When Karpicke, Butler, and Roediger asked colleg
 Scope questions have a similar appeal: they end cleanly. “Is Theorem 3 on the exam?” has an answer, and once you have it, that uncertainty is settled. “Do I understand Theorem 3?” doesn't end so neatly.
 
 ## Herring gulls and head-scratching
+
+![A European herring gull. Photo by [Rhododendrites](https://commons.wikimedia.org/wiki/File:European_herring_gull_vocalizing_(00170).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).](herring-gull.jpg){fig-alt="A herring gull standing on a ledge by the water, its yellow beak wide open mid-call, with pale gray wings and black-and-white wingtips."}
 
 The idea I find most useful comes from ethology. In the mid-twentieth century, Niko Tinbergen and others noticed that animals caught between two strong urges sometimes do something unrelated to either. Tinbergen's best-known example is the herring gull. Two males meeting at the edge of their territories are torn between attacking and fleeing, and one of them may start pulling up grass. Tinbergen called this a *displacement activity*.[^5] Humans are engaging in displacement activity when they scratch their head or stroke their chin while puzzling through a tough question.
 
