@@ -1,5 +1,5 @@
 ---
-title: "“Do we have to know this?”"
+title: "“Do we have to know …?”"
 date: 2026-12-07
 description: "Before an exam, students ask about scope, difficulty, and curves more than about the material. Psychology has a few names for why."
 categories: [teaching]
