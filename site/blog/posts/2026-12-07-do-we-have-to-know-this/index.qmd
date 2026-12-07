@@ -3,39 +3,31 @@ title: "“Do we have to know this?”"
 date: 2026-12-07
 description: "Before an exam, students ask about scope, difficulty, and curves more than about the material. Psychology has a few names for why."
 categories: [teaching]
-draft: true
 ---
 
-```{=html}
-<!-- DRAFT written with Claude. Replace the TODO comments with your own
-     examples, and put the opening in your own words. The ideas and citations have been
-     checked. The suggestions at the end are reasoned, not tested. Keep
-     them framed that way. -->
-```
+‘Tis the season for final exams. Each year I spend time in class and create space on the course discussion board for students to ask questions while they prepare. Here are a few of the most frequent ones:
 
-'Tis the season for final exams. Each year I spend time in class and create space on the course discussion board for students to ask questions while they prepare. Here are a few of the most frequent ones:
-
-“What is the format of the exam?”
-
-“Is the exam cumulative?”
-
-“Will the exam favor recent material more, or all material equally?”
-
-“Do we have to know X?” (X could be a proof, an application, a fact, the name of a fact, or one of many other details.)
-
-“Are the exam questions closer to the quiz questions in difficulty, or to the homework questions?”
-
-“How many questions are on the exam?”
-
-“Is there going to be a curve?”
+> “What is the format of the exam?”
+>
+> “Is the exam cumulative?”
+>
+> “Will the exam favor recent material more, or all material equally?”
+>
+> “Do we have to know X?” (X could be a proof, an application, a fact, the name of a fact, or one of many other details.)
+>
+> “Are the exam questions closer to the quiz questions in difficulty, or to the homework questions?”
+>
+> “How many questions are on the exam?”
+>
+> “Is there going to be a curve?”
 
 Most of these questions are about the exam, but to varying degrees, I question the value of the information sought. Much less frequently do I get questions like:
 
-“Can you explain X?”
-
-“I tried this problem and I got stuck. Can you help?”
-
-“The way I see this topic is ... Do you agree, or am I missing something?”
+> “Can you explain X?”
+>
+> “I tried this problem and I got stuck. Can you help?”
+>
+> “The way I see this topic is ... Do you agree, or am I missing something?”
 
 This is not a post to punch down on students! I know plenty of legendary, snarky answers to these questions. I heard of a professor who threatened to keep track of all “Do we have to know X?” questions and guarantee that each X would appear on the exam. And I once had a paragraph on my syllabus that read: “The final is cumulative. The final is cumulative. The final is cumulative.” Instead, I want to turn this observation into actionable information.
 
@@ -51,7 +43,7 @@ Daniel Kahneman and Shane Frederick described *attribute substitution*: when a q
 
 The question a student actually has to answer before an exam is *Am I ready for this exam?* Answering it honestly means testing yourself, and that risks finding out you aren't. The easier question is *Am I working on exam-related things?* Asking about scope, format, and grading answers that one right away, and the answer is yes. The vague activity of “studying” slips from learning the material the exam will test, to learning about the exam itself.
 
-Strictly speaking, attribute substitution is about judgment: the student concludes "I'm preparing well" from the wrong evidence. What I see in office hours is a behavior that follows from that judgment. Call it *task substitution*: choosing a task that is easier and still feels productive.
+Strictly speaking, attribute substitution is about judgment: the student concludes “I'm preparing well” from the wrong evidence. What I see in office hours is a behavior that follows from that judgment. Call it *task substitution*: choosing a task that is easier and still feels productive.
 
 ## Familiar isn't the same as understood
 
@@ -65,28 +57,29 @@ Two studies make this concrete. When Karpicke, Butler, and Roediger asked colleg
 
 [^4]: Henry L. Roediger III and Jeffrey D. Karpicke, “[Test-enhanced learning: Taking memory tests improves long-term retention](https://pubmed.ncbi.nlm.nih.gov/16507066/),” *Psychological Science* 17(3), 2006, pp. 249–255.
 
-Scope questions have a similar appeal: they end cleanly. "Is Theorem 3 on the exam?" has an answer, and once you have it, that uncertainty is settled. "Do I understand Theorem 3?" doesn't end so neatly.
+Scope questions have a similar appeal: they end cleanly. “Is Theorem 3 on the exam?” has an answer, and once you have it, that uncertainty is settled. “Do I understand Theorem 3?” doesn't end so neatly.
 
-## The herring gull
+## Herring gulls and head-scratching
 
-The idea I find most useful comes from ethology. In the mid-twentieth century, Niko Tinbergen and others noticed that animals caught between two strong urges sometimes do something unrelated to either. Tinbergen's best-known example is the herring gull. Two males meeting at the edge of their territories are torn between attacking and fleeing, and one of them may start pulling up grass. Tinbergen called this a *displacement activity*.[^5]
+The idea I find most useful comes from ethology. In the mid-twentieth century, Niko Tinbergen and others noticed that animals caught between two strong urges sometimes do something unrelated to either. Tinbergen's best-known example is the herring gull. Two males meeting at the edge of their territories are torn between attacking and fleeing, and one of them may start pulling up grass. Tinbergen called this a *displacement activity*.[^5] Humans are engaging in displacement activity when they scratch their head or stroke their chin while puzzling through a tough question.
 
 [^5]: Niko Tinbergen, “‘Derived’ activities: Their causation, biological significance, origin, and emancipation during evolution,” *Quarterly Review of Biology* 27(1), 1952, pp. 1–32; and *The Herring Gull's World*, Collins, 1953.
 
-Students before an exam face their own version of that conflict. They want to do well, and they dread the experience of being stuck and not understanding. Neither urge wins, so they do something next to the task: they reorganize notes, make a study schedule, or ask whether the exam is cumulative. It eases the tension without resolving it.
+Students before an exam face their own version of that conflict. They fear both the difficulty of learning and the embarrassment of failure. They want to do well, yet they dread the experience of being stuck and not understanding. Neither urge wins, so they do something *next* to the task: reading practice problems, reading solutions to practice problems, or asking superficial questions. It eases the tension without resolving it.
 
-Sociology has a related term. Robert Merton described *goal displacement* in bureaucracies, where following the procedures becomes the goal and the purpose they were meant to serve drops out of view.[^6] Asking about the exam is a means of preparing for it. It can quietly take the place of preparing.
+## Redirecting
 
-[^6]: Robert K. Merton, “Bureaucratic structure and personality,” *Social Forces* 18(4), 1940, pp. 560–568.
+Sometimes I model a decision process with students like this: In the course of reviewing topics, they will eventually come to something that they don't feel they know very well. They can choose to study it, or hope it's not tested. And it may or may not appear on the exam. The possible outcomes can be arranged in a $2\times2$ matrix of emojis.
 
-## What I might do about it
+|                          | Hope X is not on the exam | Study X |
+|--------------------------|---------------------------|---------|
+| **X is not on the exam** | 😮‍💨                        | 😐      |
+| **X is on the exam**     | 😫                        | 😀      |
 
-If the gull is the right picture, telling students to focus probably won't help much, because the problem isn't a lack of willpower. The trigger is the conflict, so the better approach is to make the hard part less costly and the substitutes less available. These are suggestions that follow from the ideas above, not interventions I've tested:
+I realize now that this may encourage the redirecting activity. Knowing for certain that X is or is not on the exam would avoid time “wasted” studying inconsequential material (neutral face emoji). And “study” is still too vague. The problem isn't a lack of willpower or confusion about the stakes. The trigger is the conflict itself. So the better approach is to make the hard part less costly and the substitutes less available.
 
-- **Answer the scope question with a problem.** "Do we have to know X?" "Yes. Here's a problem that will tell you whether you do."
-- **Give a concrete first step.** "Try these three problems and mark exactly where you get stuck" is easier to start than "review chapter 7."
-- **Say out loud that getting stuck is normal.** It's not evidence that you're bad at this. It's what learning feels like from the inside.
-- **Keep the logistics short.** Answer scope and format questions briefly and in writing, so they don't take over a review session.
-- **Build review sessions around retrieval.** Worked problems and self-quizzing instead of a summary lecture.
+For example, I put one “megathread” on the discussion board for all exam scope and logistics questions. I tell them the format, types of problems, formulas included, etc. I will even sometimes include an image of the exam cover sheet and ancillary material. If they ask questions that have already been answered, I point them at the megathread.
 
-<!-- TODO: anything you already do along these lines, and how it's gone. -->
+Then I model the study process of triaging the topic list in order to identify what needs the most attention. And I remind them that the exam will have problems on it, so they know they understand the material when they can do problems about it. The textbook has dozens of problems at the end of each section. I tell them to start with the first one. If they get it right, move on to the next one. If they get stuck, re-read or seek help. When they are routinely getting problems right, they're ready to move on. This gives concrete first steps and immediate feedback.
+
+I no longer do review sessions as open-ended Q&A where students ask me to solve problems for them so that they can copy down the solutions. I create a list of review problems—sometimes an entire practice exam—and I dedicate half the time to them working on those problems under exam conditions (individual work without resources). The second half of the time is dedicated to student discussion with open resources. I circulate to answer questions but don't give away answers. At the end of the session, I ask them to keep working on the exam problems (solutions are posted later), and I point out that this cycle of test, discuss, and check can be repeated without me.
